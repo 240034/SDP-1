@@ -10,7 +10,7 @@ The `Book` class has the following components:
 - `title` (title of the book)
 - `author` (author of the book)
 - `pages` (number of pages)
-- `hardcover` (true/false — whether the book has a hardcover)
+- `hardcover` (true/false, if the book has a hardcover)
 
 ## Implementation
 - A static inner class `Builder` was used.  
@@ -18,7 +18,7 @@ The `Book` class has the following components:
 
 ## Example usage
 ```java
-Book book3 = new Book.Builder()
+Book TheGambler = new Book.Builder()
         .setTitle("Игрок")
         .setAuthor("Ф.М.Достоевский")
         .setPages(343)
